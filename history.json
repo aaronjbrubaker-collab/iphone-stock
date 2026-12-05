@@ -1,0 +1,115 @@
+{
+ "events": [
+  {
+   "t": "2026-11-25T23:20:59+00:00",
+   "kind": "in",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R213",
+   "store": "Otay Ranch",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-11-26T05:10:51+00:00",
+   "kind": "out",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R213",
+   "store": "Otay Ranch",
+   "quote": ""
+  },
+  {
+   "t": "2026-12-04T07:13:32+00:00",
+   "kind": "in",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R082",
+   "store": "UTC",
+   "quote": "Available Tomorrow"
+  },
+  {
+   "t": "2026-12-04T07:13:32+00:00",
+   "kind": "in",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R294",
+   "store": "Carlsbad",
+   "quote": "Available Tomorrow"
+  },
+  {
+   "t": "2026-12-04T22:51:34+00:00",
+   "kind": "in",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R040",
+   "store": "Fashion Valley",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-12-04T22:51:34+00:00",
+   "kind": "in",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R213",
+   "store": "Otay Ranch",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-12-04T22:51:34+00:00",
+   "kind": "in",
+   "part": "MK1H4LL/A",
+   "label": "iPhone Duo 512GB Night Sky",
+   "color": "Night Sky",
+   "store_id": "R040",
+   "store": "Fashion Valley",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-12-04T22:51:34+00:00",
+   "kind": "in",
+   "part": "MK1H4LL/A",
+   "label": "iPhone Duo 512GB Night Sky",
+   "color": "Night Sky",
+   "store_id": "R082",
+   "store": "UTC",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-12-04T22:51:34+00:00",
+   "kind": "in",
+   "part": "MK1H4LL/A",
+   "label": "iPhone Duo 512GB Night Sky",
+   "color": "Night Sky",
+   "store_id": "R213",
+   "store": "Otay Ranch",
+   "quote": "Available Today"
+  },
+  {
+   "t": "2026-12-05T03:53:12+00:00",
+   "kind": "out",
+   "part": "MK1G4LL/A",
+   "label": "iPhone Duo 512GB Star White",
+   "color": "Star White",
+   "store_id": "R082",
+   "store": "UTC",
+   "quote": ""
+  },
+  {
+   "t": "2026-12-05T03:53:12+00:00",
+   "kind": "out",
+   "part": "MK1H4LL/A",
+   "label": "iPhone Duo 512GB Night Sky",
+   "color": "Night Sky",
+   "store_id": "R082",
+   "store": "UTC",
+   "quote": ""
+  }
+ ],
+ "updated_at": "2026-12-05T12:41:56+00:00"
+}
